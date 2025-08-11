@@ -1,0 +1,33 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+h2{
+    background-color: rgba(0, 255, 255, 0.541);
+    color: brown;
+    text-align: center;
+    padding: 15px;
+
+}
+
+div{
+    background-color:rgba(95, 158, 160, 0.516);
+    height:300px;
+    width:250px;
+    margin: 10px;
+    margin-left:30px ;
+    padding: 10px;
+    float: left;
+}
+img{
+    width:150px;
+    margin-left: 53px;
+    border-radius: 10%;
+}
+
+
+
+
+
+

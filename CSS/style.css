@@ -1,0 +1,32 @@
+p{
+    color: blue;
+    background-color: antiquewhite;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+body{
+    background-image: url(https://images.pexels.com/photos/371589/pexels-photo-371589.jpeg?cs=srgb&dl=clouds-conifer-daylight-371589.jpg&fm=jpg);
+    background-size: cover;
+    
+}
+
+div{
+    border: 5px inset red;
+    border-radius: 10%;
+}
+
+#head{
+    color: chocolate;
+    background-color: cornflowerblue;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.para{
+    color: rgb(223, 85, 17);
+    background-color: rgb(214, 219, 219);
+    font-style: italic;
+}
+span{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: brown;
+    font-size: 100px;
+}

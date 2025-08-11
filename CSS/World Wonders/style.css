@@ -1,0 +1,57 @@
+*{
+    background-color:lightblue;
+}
+
+
+h2{
+    text-decoration: underline;
+    text-align: center;
+    color: darkblue;
+    text-align: center;
+
+
+}
+
+.class{
+    text-decoration: underline;
+    color:darkblue;
+}
+
+img{
+    width: 187px;
+    border-radius: 48%;
+    margin-left: 9px;
+    margin-top: 30px;
+    border:5px ridge rgb(236, 216, 216);
+   
+}
+
+#purple-box{
+    background-color: #9760cd;  
+}
+
+#blue-box{
+    background-color: #40a2c3;  
+}
+
+#green-box{
+    background-color: #ccffcc;   
+}
+
+#pink-box{
+    background-color: #ffcce6;   
+}
+
+
+div{
+    height:450px;
+    width:250px;
+    float:left;
+    margin: 20px;
+    padding: 5px;
+    margin-top: 50px;
+    border:5px ridge rgba(63, 8, 8, 0.274);
+    
+}
+
+

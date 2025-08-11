@@ -1,0 +1,63 @@
+*{
+    margin:0;
+    padding:0;
+    font-family: "Roboto Slab", serif;
+
+}
+
+header{
+    background-color: rgb(88, 22, 72);
+    height:50px;
+    padding:5px;
+
+}
+.head{
+    
+    color:rgb(235, 22, 224);
+    display: flex;
+    justify-content: space-around;
+
+
+}
+
+
+video{
+    background-color:rgb(173, 71, 173);
+    width:60%;
+    height:550px;
+    margin-left: 250px;;
+
+
+}
+.row{
+    background-color: antiquewhite;
+    width:100%;
+    height:300px;
+    display: flex;
+    padding: 10px;
+}
+
+
+.image{
+    display:flex;
+    width:150px;
+    height: 200px;
+    margin: 15px;
+    margin-top: 40px;
+
+    
+}
+.image:hover{
+    box-shadow: 2px 40px white;
+}
+
+button{
+    margin-left: 55px;
+}
+
+button:hover{
+    box-shadow: 20px 40px white;
+}
+
+
+

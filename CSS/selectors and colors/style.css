@@ -1,0 +1,56 @@
+/* universal selector */
+*{
+    background-color: aquamarine;
+}
+
+
+/* tag selector */
+h1{
+    color: blue;
+    text-align: center;
+}
+
+
+/* class selector */
+.class{
+    text-decoration: underline;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    background-color: aliceblue;
+    color: blue;
+}
+
+
+/* id selector */
+#para{
+    text-align: justify;
+    font-weight: bolder;
+    font-style: italic;
+}
+
+
+/* grouped selector */
+h3,h4{
+    font-weight: bolder;
+    color: blueviolet;
+    text-align: center;
+}
+
+/* pseudoclass selectors */
+h1:hover{
+    color: aliceblue;
+    background-color: blueviolet;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* psedoelement selector */
+#para::first-line{
+    font-weight: bolder;
+    color: brown;
+    font-size: larger;
+}
+
+
+
+
+

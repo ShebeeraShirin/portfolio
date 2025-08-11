@@ -1,0 +1,187 @@
+*{
+    background-color: black;
+}
+
+
+h4{
+    color: white;
+    text-align: center;
+
+}
+
+.row{
+
+    background-color:rgb(16, 13, 13);
+    width:100%;
+    height:200px;
+    margin-top: -20px;
+    display: flex;
+
+
+}
+.col{
+    background-color: darkcyan;
+    width:50%;
+    height:200px;
+    margin:50px;
+    
+
+}
+.col1{
+    background-color: gray;
+    margin:5px;
+    width:100px;
+    height:150px;
+    margin-left: 350px;
+}
+.col2{
+    background-color: darkcyan;
+    margin:5px;
+    width:100px;
+    height:150px;
+
+}
+
+.col3{
+    background-color: darkseagreen;
+    margin: 5px;
+    width:100px;
+    height:150px;
+    
+}
+
+.col4{
+    background-color: chartreuse;
+    margin:5px;
+    width:100px;
+    height:150px;
+}
+
+.col5{
+    background-color: aliceblue;
+    margin: 5px;
+    width:100px;
+    height:150px;
+}
+
+
+.col6{
+    background-color: darkgoldenrod;
+    margin: 5px;
+    width:100px;
+    height:150px;
+    margin-left: 250px;
+    
+}
+
+.col7{
+    background-color: brown;
+    margin: 5px;
+    width:100px;
+    height:150px;
+
+
+}
+
+.col8{
+    background-color: rgb(150, 90, 145);
+    margin: 5px;
+    width:100px;
+    height:150px;
+
+}
+
+.col9{
+    background-color: rgb(88, 72, 206);
+    margin: 5px;
+    width:100px;
+    height:150px;
+}
+
+.col10{
+    background-color: rgb(38, 12, 212);
+    margin: 5px;
+    width:100px;
+    height:150px;
+}
+
+.col11{
+    background-color: rgb(129, 88, 227);
+    margin: 5px;
+    width:100px;
+    height:150px;
+}
+
+.col12{
+    background-color:gray;
+    margin: 5px;
+    width:100px;
+    height:150px;
+}
+
+.col13{
+    background-color:rgb(18, 178, 247);
+    margin: 5px;
+    width:100px;
+    height:150px;
+    margin-left: 150px;
+}
+
+.col14{
+    background-color:rgb(164, 221, 178);
+    margin: 5px;
+    width:100px;
+    height:150px;
+    
+
+}
+
+.col15{
+    background-color:rgb(231, 228, 10);
+    margin: 5px;
+    width:100px;
+    height:150px;
+}
+.col16{
+    background-color:rgb(208, 18, 107);
+    margin: 5px;
+    width:100px;
+    height:150px;
+
+}
+.col17{
+    background-color:rgb(76, 7, 45);
+    margin: 5px;
+    width:100px;
+    height:150px;
+}
+.col18{
+    background-color:gray;
+    margin: 5px;
+    width:100px;
+    height:150px;
+}
+
+.col19{
+    background-color:rgb(6, 237, 230);
+    margin: 5px;
+    width:100px;
+    height:150px;
+}
+.col20{
+    background-color:rgb(6, 135, 118);
+    margin: 5px;
+    width:100px;
+    height:150px;
+    
+}
+
+.col21{
+    background-color:rgb(97, 81, 188);
+    margin: 5px;
+    width:100px;
+    height:150px;
+}
+
+
+

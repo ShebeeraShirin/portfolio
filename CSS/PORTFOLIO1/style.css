@@ -1,0 +1,297 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: "Libertinus Serif", serif;
+    
+}
+
+.main{
+    background-image: url('https://tse2.mm.bing.net/th/id/OIP.HyzXMyxQuUIrWe8XFGSF7AHaEJ?rs=1&pid=ImgDetMain&o=7&rm=3') ;
+    width:100%;
+    height:450px;
+    background-position: center;
+    background-size:cover;
+
+}
+
+.logo{
+    width:200px;
+    margin:0;
+    height:30px;
+    
+    
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    height:30px;
+    padding: 5px;
+    justify-content: space-between;
+    margin: auto;
+
+}
+
+header{
+    position: sticky;
+    top:0;
+    z-index:1;
+}
+ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 5px;
+    margin: 10px;
+    margin-left: 50px;
+
+}
+
+ul li a{
+    color:aqua;
+    text-decoration: none;
+    font-weight: bold;
+
+}
+
+ul li a:hover{
+    color:rgb(10, 70, 102);
+}
+
+.info{
+    margin-left: 200px;
+    padding:50px;
+}
+
+.info p{
+    font-size: 20px;
+    color:rgb(111, 217, 233)
+}
+
+.info h2{
+    color:rgb(0, 200, 255)
+}
+.image{
+    width:65%;
+    height:200px;
+    position: absolute;
+    right:50px;
+    bottom:25%;
+}
+
+
+.image img{
+    height:400px;
+    margin-top: -210px;
+    position:absolute;
+    left:60%;
+    transform:translate(-55%);
+    transition: left 2s ease;
+
+}
+
+.image:hover .prsn{
+    left:55%;
+}
+.row{
+    width:100%;
+    display: flex;
+    height:300px;
+    background-color: darkgray;
+
+}
+ img{
+    height: 200px;
+    width:80%;
+    margin:20px;
+    margin-left: 10px;
+    display: flex;
+    margin-top: 50px;
+}
+
+ h3{
+    margin-left: 20px;
+
+}
+
+.row1{
+    width:100%;
+    height:350px;
+    background-color:darkgray;
+    display: flex;
+    padding: 10px;
+
+}
+
+.h2{
+    text-align: center;
+    background-color: gray;
+    height: 50%;
+}
+img:hover{
+    box-shadow: 2px 4px 6px white;
+}
+
+.row3{
+    width:100%;
+    height:500px;
+    background-color: darkgrey;
+    display: flex;
+}
+
+.col1{
+    height:430px;
+    width:300px;
+    margin: 10px;
+    border:8px inset black;
+    background-size: 100% 200%;
+    transition: all 1.2s;
+}
+
+.col1 img{
+    width:80%;
+    height: 150px;
+    padding:5px;
+    margin-top: 10px;
+    margin-left: 30px;
+
+}
+
+.col1 h2{
+    text-align: center;
+    text-decoration: underline;
+
+}
+
+.col1 p{
+    margin-top: 30px;
+    margin-left: 10px;
+}
+
+#contect{
+    width:100%;
+    background-color: darkgray;
+}
+
+form{
+    width:400px;
+    margin-left:400px;
+
+}
+.input{
+    width:100%;
+    margin:5px;
+    padding:5px;
+}
+.text{
+    margin-left: 3px;
+}
+
+button{
+    background-color: rgba(78, 72, 72, 0.929);
+    color:white ;
+    padding: 10px;
+    width:100px;
+    margin:10px auto;
+    display: block;
+}
+
+button:hover{
+    box-shadow: 1px 2px 3px white;
+}
+
+@media screen and (max-width:600px) {
+    *{
+        margin:0;
+        padding:0;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+
+    .main{
+        width:400px;
+        height:auto;
+        text-align: justify;
+
+    }
+
+    .logo{
+        width:150px;
+        height:auto;
+    }
+
+    .navbar{
+        color:gray;
+        height:auto;
+
+        
+    }
+    
+    .row{
+        display:flex;
+        flex-direction: column;
+        height: auto;
+        width: 400px;
+        background-color: darkgray;
+    
+    }
+
+    .col{
+        width:300;
+        height: auto;
+        padding: 5px;
+    }
+
+    .row1{
+        display:flex;
+        flex-direction: column;
+        height: auto;
+        width: 400px;
+        background-color: darkgray;
+
+    }
+
+    .col1{
+         width:300;
+        height: auto;
+        padding: 5px;
+
+    }
+
+    .row3{
+        display:flex;
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+        background-color: darkgray;
+
+    }
+
+    button{
+        margin:10px auto;
+        display: block;
+
+    }
+
+
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
